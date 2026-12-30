@@ -14,6 +14,13 @@ This is a simulated professional engagement using public data, not a real client
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [Wave 159 XLSX (1.5 MB)](https://www.ons.gov.uk/file?uri=%2Feconomy%2Feconomicoutputandproductivity%2Foutput%2Fdatasets%2Fbusinessinsightsandimpactontheukeconomy%2Fbicswave159%2Fbicswave1592final.xlsx)
+- [ONS dataset edition selector](https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomy)
+
+
+
 **Official dataset:** [ONS Business Insights and Conditions Survey](https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomy)
 
 Download Wave 159 (2 July 2026) XLSX; use the AI technology use questions and corresponding response/base tables. Read the companion article https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026 .
