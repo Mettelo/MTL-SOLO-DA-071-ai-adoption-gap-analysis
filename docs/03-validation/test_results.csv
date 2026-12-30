@@ -1,0 +1,6 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"Weighted rates stay in 0–100",,,NOT_RUN,
+T2,"no missing or suppressed estimate becomes zero",,,NOT_RUN,
+T3,"compare only identical question and base",,,NOT_RUN,
+T4,"check three values against the workbook",,,NOT_RUN,
+T5,"no summed or unweighted sector benchmark.",,,NOT_RUN,
